@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TypeMaster - Typing Speed</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <div class="logo">
+            <div class="logo-icon">⌨</div>
+
+            <div>
+                <h1>TypeMaster</h1>
+                <span>Typing Speed</span>
+            </div>
+        </div>
+
+        <div class="player-stats">
+
+            <div class="stat">
+                <span class="stat-icon">🪙</span>
+
+                <div>
+                    <small>Moedas</small>
+                    <strong id="moedas">0</strong>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span class="stat-icon">🏆</span>
+
+                <div>
+                    <small>Pontos</small>
+                    <strong id="pontos">0</strong>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO -->
+
+    <main class="main">
+
+        <section class="hero">
+
+            <div class="badge">
+                ⚡ DESAFIO DE DIGITAÇÃO
+            </div>
+
+            <h2>
+                Melhore sua
+                <span>velocidade</span>
+            </h2>
+
+            <p>
+                Digite o texto corretamente e tente alcançar
+                sua maior velocidade!
+            </p>
+
+        </section>
+
+
+        <!-- PAINEL DO JOGO -->
+
+        <section class="game-card">
+
+            <!-- ESTATÍSTICAS -->
+
+            <div class="game-stats">
+
+                <div class="game-stat">
+
+                    <span>⏱️</span>
+
+                    <div>
+                        <small>Tempo</small>
+
+                        <strong id="tempo">
+                            60
+                        </strong>
+
+                        <small>s</small>
+                    </div>
+
+                </div>
+
+
+                <div class="game-stat">
+
+                    <span>⚡</span>
+
+                    <div>
+                        <small>Velocidade</small>
+
+                        <strong id="wpm">
+                            0
+                        </strong>
+
+                        <small>WPM</small>
+                    </div>
+
+                </div>
+
+
+                <div class="game-stat">
+
+                    <span>🎯</span>
+
+                    <div>
+                        <small>Precisão</small>
+
+                        <strong id="precisao">
+                            100
+                        </strong>
+
+                        <small>%</small>
+                    </div>
+
+                </div>
+
+
+                <div class="game-stat">
+
+                    <span>🔥</span>
+
+                    <div>
+                        <small>Sequência</small>
+
+                        <strong id="sequencia">
+                            0
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TEXTO -->
+
+            <div class="text-area">
+
+                <div class="text-header">
+
+                    <span>
+                        📝 Digite o texto abaixo
+                    </span>
+
+                    <span id="status">
+                        Aguardando...
+                    </span>
+
+                </div>
+
+
+                <div
+                    id="texto"
+                    class="texto"
+                >
+                </div>
+
+            </div>
+
+
+            <!-- INPUT -->
+
+            <textarea
+                id="entrada"
+                placeholder="Comece a digitar aqui..."
+                spellcheck="false"
+                disabled
+            ></textarea>
+
+
+            <!-- CONTROLES -->
+
+            <div class="controls">
+
+                <button
+                    id="iniciar"
+                    class="btn-primary"
+                >
+                    ▶ Começar partida
+                </button>
+
+
+                <button
+                    id="novoTexto"
+                    class="btn-secondary"
+                >
+                    🔄 Novo texto
+                </button>
+
+            </div>
+
+
+            <!-- RESULTADO -->
+
+            <div
+                id="resultado"
+                class="resultado hidden"
+            >
+
+                <div class="resultado-icon">
+                    🏆
+                </div>
+
+                <h3>Partida concluída!</h3>
+
+                <p id="mensagemResultado">
+                    Parabéns!
+                </p>
+
+
+                <div class="result-grid">
+
+                    <div>
+                        <small>Velocidade</small>
+
+                        <strong id="resultadoWpm">
+                            0
+                        </strong>
+
+                        <span>WPM</span>
+                    </div>
+
+
+                    <div>
+                        <small>Precisão</small>
+
+                        <strong id="resultadoPrecisao">
+                            0
+                        </strong>
+
+                        <span>%</span>
+                    </div>
+
+
+                    <div>
+                        <small>Moedas</small>
+
+                        <strong id="resultadoMoedas">
+                            +0
+                        </strong>
+
+                        <span>🪙</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RANKING -->
+
+        <section class="dashboard">
+
+            <div class="dashboard-card">
+
+                <span>🏆</span>
+
+                <div>
+                    <small>Melhor pontuação</small>
+
+                    <strong id="melhorPontuacao">
+                        0
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <span>⚡</span>
+
+                <div>
+                    <small>Melhor velocidade</small>
+
+                    <strong id="melhorWpm">
+                        0 WPM
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <span>🎮</span>
+
+                <div>
+                    <small>Partidas</small>
+
+                    <strong id="partidas">
+                        0
+                    </strong>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            TypeMaster © 2026 • Treine sua digitação 🚀
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
